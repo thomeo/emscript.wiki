@@ -14,4 +14,4 @@ The plugin is available from the [GitHub](https://github.com/thomeo/emscript/rel
 TODO:
 
 - A lot of stuff can be made (and may be expected/needed), but  
-some donations would be very welcome ;-) :-)
+**some donations would be very welcome ;-) :-)**
