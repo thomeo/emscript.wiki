@@ -1,17 +1,16 @@
-GeoServer and GeoAgent is a software to monitor current location of company mobiles and tablets. The intention of the project was to bring the new feature to a scheduling software - a geoscheduling, but 
-of course you can find out also other use cases for the tools.
+EmScript is the Eclipse plugin for BMC Control-M(/Enterprise Manager) 8. Currently it is at the (very) early version but can be useful if you need to (re-)edit Control-M XML files. Due to limitation of the official Control-M's Java API (and Web Service Interface also), the plugin uses Control-M/EM utilities (which usually reside in the bin folder of the Control-M/Enterprise Manager). The utilities are required for the XML Import/Export.
 
-The GeoServer (for Linux/UNIX and Windows, written in Java) can start processes (including the tasks in the scheduling software like BMC Control-M) on a basis of the current position of the GeoAgent(s) (the mobile part for Android, written in C++ and Java).
+After the plugin installation of this version you can make Eclipse projects of the new kind. You have got a few new wizards:
+- EmScript Control-M Project
+- (EmScript) Control-M Job Folders from Control-M/EM (XML "importer")
+- (EmScript) Control-M Job Folders to Control-M/EM (XML "exporter")
 
-It's first beta of the GeoServer 1.0. Please test it with the GeoAgents, send me any issues and proposals, but please be lenient. Thank you.
+The EmScript-type projects have the additional set of settings (Properties -> Control-M Settings).
 
-The GeoServer 1.0 Beta1 for Windows and Linux/UNIX is available from the [GitHub](https://github.com/thomeo/geoserver/releases).
+Please test the plugin, send me any issues and proposals, but please be lenient. Thank you.
 
-The GeoAgent 1.0 Beta1 for Android is available from the [Google Play](https://play.google.com/store/apps/details?id=org.qtproject.geoagent).
+The plugin is available from the [GitHub](https://github.com/thomeo/emscript/releases).
 
 TODO:
-- Testing with multiple GeoAgents (the concurrency has not been much tested, the emulators are slow and I don't have more devices yet)
-- Better security (encrypted passwords, integration with external user databases)
-- Support for non-encrypted connections (only SSL mode is supported now, but SSL could not be necessary, e.g. if you use VPN connections between the server and agents).
 
-
+- A lot can be done (and may be expected/needed), but some donations are very welcome ;-) :-)
