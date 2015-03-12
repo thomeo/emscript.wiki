@@ -1,5 +1,3 @@
-![GeoAgents & GeoServer](https://lh5.ggpht.com/XqNaqX8BSqsDUe3HmnOzp0RUxJoKhxuOI_x5ULMMfgBtHH9sCVqWSTaS8VeWeEen02k=h310)
-
 GeoServer and GeoAgent is a software to monitor current location of company mobiles and tablets. The intention of the project was to bring the new feature to a scheduling software - a geoscheduling, but 
 of course you can find out also other use cases for the tools.
 
