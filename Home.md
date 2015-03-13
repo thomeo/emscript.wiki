@@ -1,8 +1,8 @@
 ###**EmScript: the Eclipse plugin for BMC Control M-8**
 
-EmScript is the Eclipse plugin for BMC Control-M(/Enterprise Manager) 8. Currently it is at the (very) early version but can be useful if you need to (re-)edit Control-M XML files. Due to limitations of the official Control-M's Java API (and Web Service Interface also), the plugin uses Control-M/EM utilities (which usually reside in the bin folder of the Control-M/EM). The utilities are required for the XML Import/Export.
+EmScript is the Eclipse plugin for BMC Control-M(/Enterprise Manager) 8. Currently it is at the (very) early version but can be useful if you need to (re-)edit Control-M XML files. Due to limitations of the Control-M/EM's official API for Java (and Web Service Interface also), the plugin uses Control-M/EM utilities (which usually reside in the bin folder of the Control-M/EM). The utilities are required for the XML Import/Export.
 
-After the plugin installation of this version you can make Eclipse projects of the new kind. You have got a few new wizards:
+After the plugin installation of this version you can make Eclipse projects of the new kind. You have a few new wizards:
 - EmScript Control-M Project
 - (EmScript) Control-M Job Folders from Control-M/EM (XML "importer")
 - (EmScript) Control-M Job Folders to Control-M/EM (XML "exporter")
@@ -15,5 +15,4 @@ The plugin is available from the [GitHub](https://github.com/thomeo/emscript/rel
 
 TODO:
 
-- A lot of stuff can be made (and may be expected/needed), but  
-**some donations would be very welcome ;-) :-)**
+- A lot of stuff can be made (and be expected/needed), but before that **some donations would be very welcome ;-) :-)**
